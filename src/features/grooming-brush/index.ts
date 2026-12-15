@@ -9,7 +9,7 @@ export interface GroomingBrushRequest {
 
 export class GroomingBrushService {
   private readonly log = new Logger('grooming-brush');
-  private readonly maxRetries = 6;
+  private readonly maxRetries = 5;
 
   async handle(req: GroomingBrushRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
